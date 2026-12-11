@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "items": {}
+  "items": {
+    "0401b870b873a31e6773f0b2c957170153a548e78462bc464989edf9dc905df4": {
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "firstSeen": "2026-12-11T16:04:06.716Z",
+      "source": "kubernetes-blog"
+    },
+    "0b39f61a8fbb2848ce73f1804fbca92427d28673db7445218ae1a30fa8791b69": {
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "firstSeen": "2026-12-11T16:04:06.716Z",
+      "source": "kubernetes-blog"
+    },
+    "2e31644f6487f318aea35da35f129eb349bc16c3607a3c25b2d36faaf497f209": {
+      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
+      "title": "Kubernetes v1.38 Sneak Peek",
+      "firstSeen": "2026-12-11T16:04:06.716Z",
+      "source": "kubernetes-blog"
+    },
+    "33270ab39ee3c0db26b8950466cbdcf1872ac2540418f36befb5a22286e005dd": {
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "firstSeen": "2026-12-11T16:04:06.716Z",
+      "source": "hugging-face-blog"
+    },
+    "ae676bab17c7c3d6c14dea264137efeb35977c5610a013a56514c73d98d0057d": {
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+      "firstSeen": "2026-12-11T16:04:06.716Z",
+      "source": "nodejs-blog"
+    }
+  }
 }
