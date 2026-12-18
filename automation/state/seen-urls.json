@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "items": {}
+  "items": {
+    "01f05b5c69055d9e811abb0f7f958f5fa5641d62fa6502749f6ac63327174f05": {
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "firstSeen": "2026-12-18T06:14:24.124Z",
+      "source": "kubernetes-blog"
+    },
+    "7e435f167e720cf535e7cf445c990deedb004ffdbefec8b89f89c98f7e2ac9cc": {
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "firstSeen": "2026-12-18T06:14:24.124Z",
+      "source": "kubernetes-blog"
+    },
+    "7d1cdba7924a167df8177ee760cfbef4d2a769f98aee9523cb8a64bcf201e72b": {
+      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+      "firstSeen": "2026-12-18T06:14:24.124Z",
+      "source": "kubernetes-blog"
+    },
+    "0401b870b873a31e6773f0b2c957170153a548e78462bc464989edf9dc905df4": {
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "firstSeen": "2026-12-18T06:14:24.124Z",
+      "source": "kubernetes-blog"
+    },
+    "0b39f61a8fbb2848ce73f1804fbca92427d28673db7445218ae1a30fa8791b69": {
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "firstSeen": "2026-12-18T06:14:24.124Z",
+      "source": "kubernetes-blog"
+    }
+  }
 }
