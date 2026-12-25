@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "items": {}
+  "items": {
+    "17a66de05088b5f71ae526a387de0499184abf44f2e64fb968f15b970f2b11fa": {
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "firstSeen": "2026-12-25T07:23:56.993Z",
+      "source": "kubernetes-blog"
+    },
+    "01f05b5c69055d9e811abb0f7f958f5fa5641d62fa6502749f6ac63327174f05": {
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "firstSeen": "2026-12-25T07:23:56.993Z",
+      "source": "kubernetes-blog"
+    },
+    "01cf51a8012da2f8086a0087067d2c4c3667fd6a070cb650106104e763ae591e": {
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "firstSeen": "2026-12-25T07:23:56.993Z",
+      "source": "kubernetes-blog"
+    },
+    "e669418c5b4349ccea2c68d694c10f57d309e92892fad11e15e8ed32c5825693": {
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "firstSeen": "2026-12-25T07:23:56.993Z",
+      "source": "kubernetes-blog"
+    },
+    "d4cf6d9f914c009c8866f67082a58cbe4eae07bc6d205372fa28a8de9d4c2a9e": {
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "firstSeen": "2026-12-25T07:23:56.993Z",
+      "source": "kubernetes-blog"
+    }
+  }
 }
