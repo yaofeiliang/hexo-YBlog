@@ -1,4 +1,35 @@
 {
   "version": 1,
-  "items": {}
+  "items": {
+    "8f95ec3f833552e898dfc81ef44897d96bf9a8d53ffd5ccf901997fbad2c4dc4": {
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "firstSeen": "2027-01-01T07:52:15.671Z",
+      "source": "kubernetes-blog"
+    },
+    "17a66de05088b5f71ae526a387de0499184abf44f2e64fb968f15b970f2b11fa": {
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "firstSeen": "2027-01-01T07:52:15.671Z",
+      "source": "kubernetes-blog"
+    },
+    "8a55a550e4cc3be1982941b54642c44c04ac2db615660b40d591eb8f745adc0a": {
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "firstSeen": "2027-01-01T07:52:15.671Z",
+      "source": "kubernetes-blog"
+    },
+    "01cf51a8012da2f8086a0087067d2c4c3667fd6a070cb650106104e763ae591e": {
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "firstSeen": "2027-01-01T07:52:15.671Z",
+      "source": "kubernetes-blog"
+    },
+    "e669418c5b4349ccea2c68d694c10f57d309e92892fad11e15e8ed32c5825693": {
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "firstSeen": "2027-01-01T07:52:15.671Z",
+      "source": "kubernetes-blog"
+    }
+  }
 }
